@@ -7,7 +7,7 @@ require (
 	github.com/google/go-github/v93 v93.0.0
 	github.com/jarcoal/httpmock v1.4.2
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.16.0
+	github.com/urfave/cli/v3 v3.16.1
 )
 
 require (
